@@ -1,4 +1,4 @@
-# Study 2 – Narrative Embeddings and Student Knowledge Trajectories
+# Narrative Embeddings and Student Knowledge Trajectories
 
 This repository contains the analysis code for the study. Raw data and generated figures are **not** included; data are available on request (see `DATA_AVAILABILITY.md`).
 
